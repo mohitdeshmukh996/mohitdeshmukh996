@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi, I'm Mohit! 👋
 
-<!--
-**mohitdeshmukh996/mohitdeshmukh996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  Aspiring Data Analyst | Turning Data into Insights
 
-Here are some ideas to get you started:
+ 👨‍💻 About Me
+- 🎓 Computer Science & Engineering Graduate.
+- 📊 Passionate about Data Analytics and Visualization.
+- 🔍 Interested in discovering meaningful insights from data.
+- 🌱 Currently improving my skills in Python and SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+ 🛠️ Technical Skills
+- SQL
+- Microsoft Excel
+- Power BI
+- Python
+
+
+📂 Featured Projects
+ 📈 Sales Performance Dashboard – Power BI
+- Developed an interactive dashboard to analyse sales performance.
+- Visualized sales, profit, and units sold.
+- Explored product categories, segments, and discount bands.
+- Used data visualization to communicate business insights.
+
+
+ 🎯 Current Focus
+-Learning, building projects, and transforming raw data into meaningful insights.
+
+🤝 Connect With Me
+- LinkedIn: www.linkedin.com/in/mohit-deshmukh-2053b0371
+
